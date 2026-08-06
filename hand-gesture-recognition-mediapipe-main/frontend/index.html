@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gesture Trainer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Gesture Trainer</h2>
+
+    <video id="video" autoplay></video>
+
+    <div class="button-group">
+        <button class="btn" onclick="setTarget('Open')">Open</button>
+        <button class="btn" onclick="setTarget('Close')">Close</button>
+        <button class="btn" onclick="setTarget('Pointer')">Pointer</button>
+        <button class="btn" onclick="setTarget('OK')">OK</button>
+    </div>
+
+    <p class="target-wrapper">Target: <span id="target">None</span></p>
+
+    <div id="result">Waiting for camera...</div>
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>

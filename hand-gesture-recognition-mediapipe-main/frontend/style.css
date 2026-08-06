@@ -1,0 +1,119 @@
+/* Import a modern, clean Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    /* A sleek dark-blue gradient background */
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+    text-align: center;
+    width: 90%;
+    max-width: 550px;
+}
+
+h2 {
+    margin-bottom: 25px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+video {
+    width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+    background-color: #000; /* Gives a black frame before the camera loads */
+    margin-bottom: 25px;
+    transform: scaleX(-1); /* Optional: Mirrors the webcam so it feels more natural */
+}
+
+.button-group {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 25px;
+}
+
+.btn {
+    background: linear-gradient(to right, #00c6ff, #0072ff);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 30px; /* Pill shape */
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(0, 198, 255, 0.4);
+}
+
+.btn:active {
+    transform: translateY(1px);
+}
+
+.target-wrapper {
+    font-size: 18px;
+    margin-bottom: 20px;
+    color: #cbd5e1;
+}
+
+#target {
+    font-weight: 600;
+    color: #00c6ff;
+    background: rgba(0, 198, 255, 0.1);
+    padding: 4px 12px;
+    border-radius: 8px;
+    margin-left: 8px;
+}
+
+/* Base style for the result card */
+#result {
+    min-height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+    border-radius: 12px;
+    font-size: 20px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+/* Success State */
+.correct {
+    background: rgba(40, 167, 69, 0.2) !important;
+    color: #4ade80 !important;
+    border: 1px solid rgba(74, 222, 128, 0.5);
+    box-shadow: 0 0 15px rgba(40, 167, 69, 0.2);
+}
+
+/* Failure State */
+.wrong {
+    background: rgba(220, 53, 69, 0.2) !important;
+    color: #ff7675 !important;
+    border: 1px solid rgba(255, 118, 117, 0.5);
+    box-shadow: 0 0 15px rgba(220, 53, 69, 0.2);
+}
